@@ -1,0 +1,22 @@
+# Banco de preguntas (fuente original)
+banco-preguntas/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.kiro/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (por si se agrega tooling más adelante)
+node_modules/
+npm-debug.log*
+
+# Logs
+*.log
