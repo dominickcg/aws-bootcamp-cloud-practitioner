@@ -1,6 +1,6 @@
 [← Volver al índice](../../)
 
-# Sesión 1 — Dominio 1: Conceptos de la nube
+# Dominio 1: Conceptos de la nube
 
 Preguntas sobre los conceptos fundamentales de la nube, ventajas, estrategias de migración y el AWS Well-Architected Framework.
 
@@ -462,4 +462,4 @@ El pilar de Seguridad del Well-Architected Framework recomienda aplicar el princ
 
 | ← Anterior | Siguiente → |
 |:---|---:|
-| [Práctica inicial: Verdadero o Falso](../verdadero-o-falso/) | [WAR Game](../../sesion-2/war-game/) |
+| [Práctica inicial: Verdadero o Falso](../verdadero-o-falso/) | [WAR Game](../../dominio-2-seguridad-y-cumplimiento/war-game/) |

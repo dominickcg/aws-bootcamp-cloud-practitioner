@@ -206,4 +206,4 @@ Una de las seis ventajas de la computación en la nube es dejar de adivinar la c
 
 | Siguiente → |
 |---:|
-| [Dominio 1: Conceptos de la nube](../dominio-1-conceptos-de-la-nube/) |
+| [Dominio 1: Conceptos de la nube](../preguntas-tipo-examen-dominio-1/) |

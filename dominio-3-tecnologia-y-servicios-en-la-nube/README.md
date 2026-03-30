@@ -1,10 +1,10 @@
-[← Volver al índice](../../)
+[← Volver al índice](../)
 
-# Sesión 3 — Dominio 3: Tecnología y servicios en la nube
+# Dominio 3: Tecnología y servicios en la nube
 
-Preguntas sobre herramientas de interacción con AWS, modelos de despliegue, servicios de cómputo, contenedores, redes y entrega de contenido.
+Preguntas sobre herramientas de interacción con AWS, modelos de despliegue, servicios de cómputo, contenedores, almacenamiento, bases de datos, redes y entrega de contenido.
 
-📝 **21 preguntas** en esta sección.
+📝 **32 preguntas** en esta sección.
 
 ---
 
@@ -497,6 +497,259 @@ Amazon Route 53 es el servicio de DNS y registro de dominios de AWS. Permite reg
 
 ---
 
-| ← Anterior |
-|:---|
-| [Dominio 2: Seguridad y cumplimiento](../../sesion-2/dominio-2-seguridad-y-cumplimiento/) |
+### Pregunta 76
+
+Una institución financiera necesita transferir grandes volúmenes de datos entre su centro de datos y AWS con alta confiabilidad y menor latencia que una conexión pública a Internet.
+¿Qué servicio proporciona este tipo de enlace?
+
+A. AWS Direct Connect  
+B. AWS Site-to-Site VPN  
+C. AWS Client VPN  
+D. NAT Gateway
+
+<details>
+<summary>Ver respuesta</summary>
+
+**Respuesta correcta: A. AWS Direct Connect**
+
+AWS Direct Connect establece una conexión de red dedicada y privada entre el centro de datos del cliente y AWS, ofreciendo mayor confiabilidad, menor latencia y mayor ancho de banda que una conexión pública a Internet.
+
+📖 [Documentación oficial de AWS: ¿Qué es AWS Direct Connect?](https://docs.aws.amazon.com/es_es/directconnect/latest/UserGuide/Welcome.html)
+
+</details>
+
+---
+
+### Pregunta 77
+
+Una empresa debe almacenar grandes cantidades de imágenes, videos, documentos y respaldos con alta durabilidad y acceso desde múltiples aplicaciones dentro y fuera de AWS, usando un servicio que escale sin límites.
+¿Qué servicio satisface estos casos de uso?
+
+A. Amazon EBS  
+B. Amazon S3  
+C. Amazon EFS  
+D. AWS Backup
+
+<details>
+<summary>Ver respuesta</summary>
+
+**Respuesta correcta: B. Amazon S3**
+
+Amazon S3 es un servicio de almacenamiento de objetos que ofrece escalabilidad prácticamente ilimitada, durabilidad del 99.999999999% (11 nueves) y acceso desde cualquier lugar. Es ideal para almacenar imágenes, videos, documentos y respaldos.
+
+📖 [Documentación oficial de AWS: ¿Qué es Amazon S3?](https://docs.aws.amazon.com/es_es/AmazonS3/latest/userguide/Welcome.html)
+
+</details>
+
+---
+
+### Pregunta 78
+
+Una organización almacena reportes que se consultan pocas veces al año. Requieren bajo costo, pero los datos deben estar inmediatamente disponibles cuando se necesiten.
+¿Qué clase de S3 es la MÁS adecuada?
+
+A. S3 Standard  
+B. S3 One-Zone IA  
+C. S3 Standard-IA  
+D. S3 Glacier Flexible Retrieval
+
+<details>
+<summary>Ver respuesta</summary>
+
+**Respuesta correcta: C. S3 Standard-IA**
+
+S3 Standard-IA (Infrequent Access) está diseñada para datos de acceso infrecuente que requieren disponibilidad inmediata en milisegundos. Ofrece menor costo que S3 Standard y almacena los datos en múltiples zonas de disponibilidad para mayor resiliencia.
+
+📖 [Documentación oficial de AWS: Clases de almacenamiento de Amazon S3](https://docs.aws.amazon.com/es_es/AmazonS3/latest/userguide/storage-class-intro.html)
+
+</details>
+
+---
+
+### Pregunta 79
+
+Una televisora almacena miles de grabaciones que se usan de forma impredecible: algunas se consultan con frecuencia, otras pueden pasar años sin usarse. El equipo quiere una solución que reduzca costos y se adapte a estos cambios.
+¿Qué clase de almacenamiento de S3 es la MÁS adecuada?
+
+A. S3 Standard  
+B. S3 Intelligent-Tiering  
+C. S3 Glacier Instant Retrieval  
+D. S3 Standard-IA
+
+<details>
+<summary>Ver respuesta</summary>
+
+**Respuesta correcta: B. S3 Intelligent-Tiering**
+
+S3 Intelligent-Tiering mueve automáticamente los objetos entre niveles de acceso frecuente e infrecuente según los patrones de uso, optimizando costos sin impacto en el rendimiento. Es ideal cuando los patrones de acceso son impredecibles o cambiantes.
+
+📖 [Documentación oficial de AWS: Clases de almacenamiento de Amazon S3](https://docs.aws.amazon.com/es_es/AmazonS3/latest/userguide/storage-class-intro.html)
+
+</details>
+
+---
+
+### Pregunta 80
+
+Una organización gubernamental debe conservar documentos históricos durante más de 15 años para cumplir requisitos legales. Estos archivos rara vez se consultan y aceptan tiempos de recuperación de varias horas a cambio de reducir costos al máximo.
+¿Qué clase de almacenamiento de S3 es la MÁS adecuada?
+
+A. S3 Glacier Flexible Retrieval  
+B. S3 Glacier Instant Retrieval  
+C. S3 One Zone-IA  
+D. S3 Glacier Deep Archive
+
+<details>
+<summary>Ver respuesta</summary>
+
+**Respuesta correcta: D. S3 Glacier Deep Archive**
+
+S3 Glacier Deep Archive es la clase de almacenamiento más económica de Amazon S3, diseñada para retención a largo plazo (10 años o más) de datos que rara vez se consultan. Los tiempos de recuperación son de horas, lo cual se ajusta al requisito del escenario.
+
+📖 [Documentación oficial de AWS: Clases de almacenamiento de Amazon S3](https://docs.aws.amazon.com/es_es/AmazonS3/latest/userguide/storage-class-intro.html)
+
+</details>
+
+---
+
+### Pregunta 81
+
+Un equipo de ingeniería ejecuta un motor de procesamiento de datos en instancias EC2 que genera grandes volúmenes de archivos intermedios que solo se utilizan durante la ejecución. Estos archivos no necesitan conservarse si la instancia se detiene.
+¿Qué opción de almacenamiento es la MÁS adecuada para este caso?
+
+A. Amazon EBS  
+B. Amazon S3  
+C. Almacén de Instancias (Instance Store)  
+D. AWS Backup
+
+<details>
+<summary>Ver respuesta</summary>
+
+**Respuesta correcta: C. Almacén de Instancias (Instance Store)**
+
+Instance Store proporciona almacenamiento temporal a nivel de bloque para instancias EC2, ideal para datos que cambian frecuentemente como cachés y archivos temporales. Los datos se pierden cuando la instancia se detiene o termina.
+
+📖 [Documentación oficial de AWS: Almacenamiento de instancias](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/InstanceStorage.html)
+
+</details>
+
+---
+
+### Pregunta 82
+
+Una empresa quiere migrar su servidor de archivos local basado en NFS hacia un servicio en AWS que permita a múltiples instancias EC2 acceder simultáneamente al mismo conjunto de archivos, incluso si están distribuidas en distintas AZs.
+¿Qué servicio es el mejor para este caso con la MAYOR eficiencia operativa?
+
+A. Amazon EFS  
+B. Amazon FSx for Windows File Server  
+C. Amazon EBS  
+D. Amazon S3
+
+<details>
+<summary>Ver respuesta</summary>
+
+**Respuesta correcta: A. Amazon EFS**
+
+Amazon EFS es un sistema de archivos NFS completamente administrado que permite el acceso simultáneo desde múltiples instancias EC2 distribuidas en distintas zonas de disponibilidad. Es la opción ideal para migrar servidores de archivos basados en NFS.
+
+📖 [Documentación oficial de AWS: Cómo funciona Amazon EFS](https://docs.aws.amazon.com/es_es/efs/latest/ug/how-it-works.html)
+
+</details>
+
+---
+
+### Pregunta 83
+
+Una organización quiere una base de datos relacional que continúe operando en caso de falla de una zona de disponibilidad, sin tener que configurar manualmente replicación o failover.
+¿Qué servicio cumple con estos requisitos?
+
+A. Amazon DynamoDB  
+B. Amazon RDS en una sola AZ  
+C. Amazon RDS Multi-AZ  
+D. Read Replicas de Amazon RDS
+
+<details>
+<summary>Ver respuesta</summary>
+
+**Respuesta correcta: C. Amazon RDS Multi-AZ**
+
+Amazon RDS Multi-AZ mantiene una réplica en espera en otra zona de disponibilidad y realiza failover automático en caso de falla, sin necesidad de configurar manualmente la replicación ni el proceso de conmutación.
+
+📖 [Documentación oficial de AWS: Implementaciones Multi-AZ de Amazon RDS](https://docs.aws.amazon.com/es_es/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.html)
+
+</details>
+
+---
+
+### Pregunta 84
+
+Una plataforma de reservas de viajes experimenta picos de tráfico y requiere bases de datos relacionales con rendimiento superior al de implementaciones tradicionales y con alta disponibilidad integrada. Deben ser compatibles con MySQL o PostgreSQL.
+¿Qué servicio de AWS es el MÁS adecuado?
+
+A. Amazon RDS for MySQL  
+B. Amazon Aurora  
+C. Amazon Redshift  
+D. Amazon RDS for PostgreSQL
+
+<details>
+<summary>Ver respuesta</summary>
+
+**Respuesta correcta: B. Amazon Aurora**
+
+Amazon Aurora es compatible con MySQL y PostgreSQL, ofreciendo hasta 5 veces el rendimiento de MySQL y 3 veces el de PostgreSQL. Incluye alta disponibilidad integrada con replicación automática en múltiples zonas de disponibilidad.
+
+📖 [Documentación oficial de AWS: ¿Qué es Amazon Aurora?](https://docs.aws.amazon.com/es_es/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html)
+
+</details>
+
+---
+
+### Pregunta 85
+
+Una plataforma de videojuegos en línea debe almacenar perfiles, puntajes y estados de partida con acceso en milisegundos de un dígito. La carga varía mucho según los jugadores conectados, y necesitan un servicio totalmente administrado que escale automáticamente.
+¿Qué servicio de AWS es el MÁS adecuado?
+
+A. Amazon Aurora Serverless  
+B. Amazon DynamoDB  
+C. Amazon ElastiCache  
+D. Amazon Redshift
+
+<details>
+<summary>Ver respuesta</summary>
+
+**Respuesta correcta: B. Amazon DynamoDB**
+
+Amazon DynamoDB es una base de datos NoSQL totalmente administrada que ofrece rendimiento en milisegundos de un dígito a cualquier escala. Su modo bajo demanda escala automáticamente la capacidad según el tráfico, sin necesidad de administración.
+
+📖 [Documentación oficial de AWS: ¿Qué es Amazon DynamoDB?](https://docs.aws.amazon.com/es_es/amazondynamodb/latest/developerguide/Introduction.html)
+
+</details>
+
+---
+
+### Pregunta 86
+
+El equipo de NovaRetail necesita procesar imágenes que los usuarios cargan en una aplicación web. Cada vez que se sube una imagen a un bucket de S3, debe ejecutarse automáticamente código que genere versiones comprimidas.
+¿Qué servicio de AWS es el MÁS adecuado para este caso?
+
+A. AWS Batch  
+B. Amazon ECS  
+C. Amazon EC2  
+D. AWS Lambda
+
+<details>
+<summary>Ver respuesta</summary>
+
+**Respuesta correcta: D. AWS Lambda**
+
+AWS Lambda permite ejecutar código automáticamente en respuesta a eventos de Amazon S3, como la carga de un objeto. Es ideal para procesamiento de imágenes bajo demanda sin necesidad de aprovisionar ni administrar servidores.
+
+📖 [Documentación oficial de AWS: Uso de AWS Lambda con Amazon S3](https://docs.aws.amazon.com/es_es/lambda/latest/dg/with-s3.html)
+
+</details>
+
+---
+
+| ← Anterior | Siguiente → |
+|:---|---:|
+| [Dominio 2: Seguridad y cumplimiento](../dominio-2-seguridad-y-cumplimiento/preguntas-tipo-examen-dominio-2/) | [Dominio 4: Facturación, precios y soporte](../dominio-4-facturacion-precios-y-soporte/) |

@@ -155,4 +155,4 @@ AWS Security Hub proporciona una vista consolidada del estado de seguridad en AW
 
 | ← Anterior | Siguiente → |
 |:---|---:|
-| [Dominio 1: Conceptos de la nube](../../sesion-1/dominio-1-conceptos-de-la-nube/) | [Dominio 2: Seguridad y cumplimiento](../dominio-2-seguridad-y-cumplimiento/) |
+| [Dominio 1: Conceptos de la nube](../../dominio-1-conceptos-de-la-nube/preguntas-tipo-examen-dominio-1/) | [Dominio 2: Seguridad y cumplimiento](../preguntas-tipo-examen-dominio-2/) |

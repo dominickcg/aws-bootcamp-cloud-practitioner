@@ -1,6 +1,6 @@
 [← Volver al índice](../../)
 
-# Sesión 2 — Dominio 2: Seguridad y cumplimiento
+# Dominio 2: Seguridad y cumplimiento
 
 Preguntas sobre el modelo de responsabilidad compartida, IAM, servicios de seguridad, cumplimiento y protección de datos en AWS.
 
@@ -414,4 +414,4 @@ AWS Key Management Service (KMS) permite crear y administrar claves de cifrado p
 
 | ← Anterior | Siguiente → |
 |:---|---:|
-| [WAR Game](../war-game/) | [Dominio 3: Tecnología y servicios en la nube](../../sesion-3/dominio-3-tecnologia-y-servicios-en-la-nube/) |
+| [WAR Game](../war-game/) | [Dominio 3: Tecnología y servicios en la nube](../../dominio-3-tecnologia-y-servicios-en-la-nube/) |
